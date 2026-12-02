@@ -15,7 +15,7 @@
   <table>
     <tr>
       <td width="25%">
-        Deel Teams-bericht.
+        Verstuur automatisch Teams-berichten.
       </td>
       <td width="75%">
         <img src="https://github.com/user-attachments/assets/1166b9ae-9e0d-4987-8373-1c5b180462cd" width="100%" style="border:8px solid white;"/>
