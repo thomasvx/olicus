@@ -5,7 +5,7 @@
 </p>
 <br>
 
-[Download _Olicus_.](https://github.com/thomasvx/olicus/releases/download/v261202/olicus.exe)
+[Download _Olicus_.](https://github.com/thomasvx/olicus/releases/download/v261208/olicus.exe)
 
 * Geef een map of bestanden. Het programma maakt een lijst met ontvangers.
 * Of voeg handmatig namen toe.
