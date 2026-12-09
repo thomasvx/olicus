@@ -7,9 +7,9 @@
 
 [Download _Olicus_.](https://github.com/thomasvx/olicus/releases/download/v261208/olicus.exe)
 
-* Het programma maakt een lijst met ontvangers op basis van een map of bestanden.
+* Geef een map of bestanden. De namen worden automatisch herleid.
 * Of voeg handmatig namen toe.
-* Daarna worden al je berichten met een druk op de knop automatisch verstuurd.
+* Met één klik worden je berichten verstuurd.
 
 <br>
 <p align="center">
