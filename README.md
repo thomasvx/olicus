@@ -5,7 +5,7 @@
 </p>
 <br>
 
-[Download _Olicus_.](https://github.com/thomasvx/olicus/releases/download/v261216/olicus.exe)
+[Download _Olicus_.](https://github.com/thomasvx/olicus/releases/download/v261227/olicus.exe)
 
 * Geef een map of bestanden. De namen worden automatisch herleid.
 * Of voeg handmatig namen toe.
